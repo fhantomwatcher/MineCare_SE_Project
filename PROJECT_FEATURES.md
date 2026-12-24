@@ -10,3 +10,9 @@ Acceptance: added slots appear in the booking list within one minute.
 ## CounF-04: Manage counsellor profile
 As a Counsellor, I want to add my languages, qualifications and specialisations to my profile so that students can find the right counsellor.
 Acceptance: profile shows qualifications, languages, experience and the Verified badge.
+
+## ModF-01 : See members only by nickname
+as moderator can see the real name of the members so added the nickname system to replace the real name.
+
+## ModF-02 : See a queue of posts waiting for review
+add the post review section for moderator.
