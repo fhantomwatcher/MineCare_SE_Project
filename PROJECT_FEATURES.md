@@ -16,3 +16,6 @@ as moderator can see the real name of the members so added the nickname system t
 
 ## ModF-02 : See a queue of posts waiting for review
 add the post review section for moderator.
+
+## MOdF-03 : Receive reports from members in a report queue
+Moderator can see the reports on report queue sent by members
