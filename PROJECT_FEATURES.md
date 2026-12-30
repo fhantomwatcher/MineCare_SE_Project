@@ -22,3 +22,6 @@ Moderator can see the reports on report queue sent by members
 ## Gues-01: See emergency helpline numbers without logging in
 As a Guest, I want to see emergency helpline numbers without logging in so that I can reach urgent help even before I create an account.
 Acceptance: helpline numbers are visible on the home page for everyone and work on mobile and desktop.
+## Gues-02: Read what MindCare is and what it does not do
+As a Guest, I want to read what MindCare is and what it does not do so that I know it supports wellbeing and does not diagnose or prescribe.
+Acceptance: the About page states the purpose and clearly says it is not a medical diagnosis.
