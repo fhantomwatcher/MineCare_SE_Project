@@ -25,3 +25,7 @@ Acceptance: helpline numbers are visible on the home page for everyone and work 
 ## Gues-02: Read what MindCare is and what it does not do
 As a Guest, I want to read what MindCare is and what it does not do so that I know it supports wellbeing and does not diagnose or prescribe.
 Acceptance: the About page states the purpose and clearly says it is not a medical diagnosis.
+
+## Gues-03: Switch the interface between Bangla and English before logging in
+As a Guest, I want to switch the interface between Bangla and English before logging in so that I can understand the app in my own language.
+Acceptance: the language toggle is on every public page and the choice is kept after registration.
