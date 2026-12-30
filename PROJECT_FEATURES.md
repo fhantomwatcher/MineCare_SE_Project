@@ -19,3 +19,6 @@ add the post review section for moderator.
 
 ## MOdF-03 : Receive reports from members in a report queue
 Moderator can see the reports on report queue sent by members
+## Gues-01: See emergency helpline numbers without logging in
+As a Guest, I want to see emergency helpline numbers without logging in so that I can reach urgent help even before I create an account.
+Acceptance: helpline numbers are visible on the home page for everyone and work on mobile and desktop.
