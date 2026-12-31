@@ -29,3 +29,11 @@ Acceptance: the About page states the purpose and clearly says it is not a medic
 ## Gues-03: Switch the interface between Bangla and English before logging in
 As a Guest, I want to switch the interface between Bangla and English before logging in so that I can understand the app in my own language.
 Acceptance: the language toggle is on every public page and the choice is kept after registration.
+
+## AdF-01: Log in with role-based admin access
+As an Admin, I want to log in with role-based admin access so that only authorised people can use the admin functions.
+Acceptance: an admin can reach the admin dashboard after logging in, and other roles cannot.
+
+## AdF-02: Verify counsellor accounts before they go live
+As an Admin, I want to verify counsellor accounts before they go live so that students only meet genuine counsellors.
+Acceptance: an unverified counsellor is not visible to students, and a verified one gets the Verified badge.
